@@ -5,7 +5,7 @@ export const siteConfig = {
   accentColor: "#b2a491",
   social: {
     email: "nachocondep@gmail.com",
-    linkedin: "www.linkedin.com/in/ignacio-conde-7713ab12b",
+    linkedin: "https://www.linkedin.com/in/ignacio-conde-7713ab12b",
     instagram: "https://www.instagram.com/demasiado.grafico/",
   },
   aboutMe:
