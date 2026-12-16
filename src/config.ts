@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Nacho Conde",
   title: "Diseñador Gráfico",
   description: "Mi web personal y portfolio",
-  accentColor: "#f5f5f5",
+  accentColor: "#8d8d8d",
   social: {
     email: "nachocondep@gmail.com",
     linkedin: "www.linkedin.com/in/ignacio-conde-7713ab12b",
