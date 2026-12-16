@@ -10,7 +10,8 @@ export const siteConfig = {
   },
   sobreMe:
     "Portfolio de Ignacio Conde. Diseño gráfico, identidad visual, editorial y dirección de arte.",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+  skills: ["Dirección de arte","Identidad visual","Diseño editorial",
+    "Diseño gráfico","Diseño digital","UI / UX","Artes finales","Retoque fotográfico","Motion graphics","Adobe Creative Suite","Figma",],
   projects: [
     {
       name: "AI Dev Roundup Newsletter",
