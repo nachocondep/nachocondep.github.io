@@ -2,14 +2,14 @@ export const siteConfig = {
   name: "Nacho Conde",
   title: "Diseñador Gráfico",
   description: "Mi web personal y portfolio",
-  accentColor: "#8d8d8d",
+  accentColor: "#b2a491",
   social: {
     email: "nachocondep@gmail.com",
     linkedin: "www.linkedin.com/in/ignacio-conde-7713ab12b",
     instagram: "https://www.instagram.com/demasiado.grafico/",
   },
-  aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
+  sobreMe:
+    "Portfolio de Ignacio Conde. Diseño gráfico, identidad visual, editorial y dirección de arte.",
   skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
   projects: [
     {
